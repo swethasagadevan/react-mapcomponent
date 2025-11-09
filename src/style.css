@@ -1,0 +1,19 @@
+.div_imageGallery{
+    background-color: rgb(227, 223, 223);
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.pictureframe{
+    border:3px solid gray;
+    background-color: white;
+    padding: 5px;
+    margin: 10px;
+    flex-basis: 20%;
+    flex-grow: 1;
+}
+
+.div_imageGallery img{
+   width: 100%;
+   height: 80%;
+}
